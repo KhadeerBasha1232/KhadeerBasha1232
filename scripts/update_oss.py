@@ -20,7 +20,8 @@ USER = "KhadeerBasha1232"
 ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 PROJECTS = ROOT / "scripts" / "projects.json"
-RECENT_COUNT = 6
+TABLE_COUNT = 6
+RECENT_COUNT = 4
 START, END = "<!-- oss:start -->", "<!-- oss:end -->"
 
 SEARCH_QUERY = f"author:{USER} type:pr is:merged -user:{USER}"
@@ -79,18 +80,32 @@ def build_section(prs, notes):
         badge("combined_stars", short_number(total_stars) + "+"),
         "</p>",
         "",
-        "| Project | Stars | Merged | What I worked on |",
-        "|---|---|---:|---|",
     ]
-    for repo in sorted(by_repo, key=lambda r: -stars[r]):
+    header = ["| Project | Stars | Merged | What I worked on |", "|---|---|---:|---|"]
+    # Show the most-starred projects, but always keep the one with the most
+    # merged PRs visible; fold the rest so the profile stays short.
+    by_stars = sorted(by_repo, key=lambda r: -stars[r])
+    shown = by_stars[:TABLE_COUNT]
+    busiest = max(by_repo, key=lambda r: len(by_repo[r]))
+    if busiest not in shown:
+        shown = shown[:TABLE_COUNT - 1] + [busiest]
+    order = [r for r in by_stars if r in shown] + [r for r in by_stars if r not in shown]
+    rows = []
+    for repo in order:
         info = notes.get(repo, {})
         name = info.get("name", repo.split("/")[1])
         note = info.get("note", "")
         pulls = (f"https://github.com/{repo}/pulls?q=is%3Apr+author%3A{USER}+is%3Amerged")
         star_img = (f'<img src="https://img.shields.io/github/stars/{repo}?style=flat-square'
                     f'&label=%E2%98%85&labelColor=111113&color=111113" alt="stars">')
-        lines.append(f"| **[{name}](https://github.com/{repo})** | {star_img} | "
-                     f"[**{len(by_repo[repo])}**]({pulls}) | {note} |")
+        rows.append(f"| **[{name}](https://github.com/{repo})** | {star_img} | "
+                    f"[**{len(by_repo[repo])}**]({pulls}) | {note} |")
+
+    lines += header + rows[:TABLE_COUNT]
+    if rows[TABLE_COUNT:]:
+        more = len(rows) - TABLE_COUNT
+        lines += ["", f"<details><summary>{more} more project{'s' if more > 1 else ''}</summary>",
+                  "", *header, *rows[TABLE_COUNT:], "", "</details>"]
 
     # Latest merged PRs, at most one per project so the list stays varied.
     def merged_at(pr):
