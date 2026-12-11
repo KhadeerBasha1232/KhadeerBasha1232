@@ -1,0 +1,88 @@
+<a href="https://khadeerbasha.in">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img src="assets/header-light.svg" alt="Khadeer Basha, Full Stack & Applied AI Developer and open-source contributor" width="100%">
+  </picture>
+</a>
+
+<p>
+  <a href="https://khadeerbasha.in"><img src="https://img.shields.io/badge/khadeerbasha.in-111113?style=flat-square&logo=googlechrome&logoColor=c6f24e" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/khadeer-basha-shaik"><img src="https://img.shields.io/badge/LinkedIn-111113?style=flat-square&logo=linkedin&logoColor=c6f24e" alt="LinkedIn"></a>
+  <a href="mailto:khadeer123ab@gmail.com"><img src="https://img.shields.io/badge/Email-111113?style=flat-square&logo=gmail&logoColor=c6f24e" alt="Email"></a>
+</p>
+
+### `01 /` Engineer who ships.
+
+Full stack developer with 3+ years of shipping production software end to end, from system design to deployment, in Python, TypeScript and Go.
+At **Wantik Technologies** I build an AI-driven, multi-tenant ERP/CRM now used by **20+ companies and 135+ users**, including an AI voice agent that follows up with leads.
+
+### `02 /` Giving back upstream.
+
+I spend a lot of my time fixing bugs and shipping small, well-tested improvements in open-source projects, mostly maps, open data and developer tools.
+
+<!-- oss:start -->
+<p>
+  <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests"><img src="https://img.shields.io/badge/merged_PRs-156-c6f24e?style=for-the-badge&labelColor=111113" alt="merged PRs"></a>
+  <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests"><img src="https://img.shields.io/badge/projects-13-c6f24e?style=for-the-badge&labelColor=111113" alt="projects"></a>
+  <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests"><img src="https://img.shields.io/badge/combined_stars-173k%2B-c6f24e?style=for-the-badge&labelColor=111113" alt="combined stars"></a>
+</p>
+
+| Project | Stars | Merged | What I worked on |
+|---|---|---:|---|
+| **[claude-mem](https://github.com/thedotmack/claude-mem)** | <img src="https://img.shields.io/github/stars/thedotmack/claude-mem?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**3**](https://github.com/thedotmack/claude-mem/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | Worker daemon on Linux, OAuth expiry, sync port |
+| **[git-cliff](https://github.com/orhun/git-cliff)** | <img src="https://img.shields.io/github/stars/orhun/git-cliff?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**3**](https://github.com/orhun/git-cliff/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | <code>short_id</code> in templates, criterion benchmarks |
+| **[MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js)** | <img src="https://img.shields.io/github/stars/maplibre/maplibre-gl-js?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**7**](https://github.com/maplibre/maplibre-gl-js/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | <code>line-offset</code> rendering, zoom limits, fullscreen, a11y |
+| **[Binaryen](https://github.com/WebAssembly/binaryen)** | <img src="https://img.shields.io/github/stars/WebAssembly/binaryen?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**1**](https://github.com/WebAssembly/binaryen/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | MixedArena cleanup |
+| **[folium](https://github.com/python-visualization/folium)** | <img src="https://img.shields.io/github/stars/python-visualization/folium?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**5**](https://github.com/python-visualization/folium/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | TopoJSON geometries, <code>JsCode</code> references, icons |
+| **[Maputnik](https://github.com/maplibre/maputnik)** | <img src="https://img.shields.io/github/stars/maplibre/maputnik?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**18**](https://github.com/maplibre/maputnik/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | Style editor features, color picker, PMTiles, i18n tests |
+| **[nanocoder](https://github.com/Nano-Collective/nanocoder)** | <img src="https://img.shields.io/github/stars/Nano-Collective/nanocoder?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**1**](https://github.com/Nano-Collective/nanocoder/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | <code>/retry</code> command fix |
+| **[leaflet-providers](https://github.com/leaflet-extras/leaflet-providers)** | <img src="https://img.shields.io/github/stars/leaflet-extras/leaflet-providers?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**6**](https://github.com/leaflet-extras/leaflet-providers/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | Tile service migrations, browser tests in CI |
+| **[All the Places](https://github.com/alltheplaces/alltheplaces)** | <img src="https://img.shields.io/github/stars/alltheplaces/alltheplaces?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**100**](https://github.com/alltheplaces/alltheplaces/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | New spiders and data-quality fixes for OpenStreetMap |
+| **[fourmolu](https://github.com/fourmolu/fourmolu)** | <img src="https://img.shields.io/github/stars/fourmolu/fourmolu?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**2**](https://github.com/fourmolu/fourmolu/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | Haskell formatter fixes |
+| **[MapLibre Style Spec](https://github.com/maplibre/maplibre-style-spec)** | <img src="https://img.shields.io/github/stars/maplibre/maplibre-style-spec?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**3**](https://github.com/maplibre/maplibre-style-spec/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | Spec documentation |
+| **[maplibre-gl-leaflet](https://github.com/maplibre/maplibre-gl-leaflet)** | <img src="https://img.shields.io/github/stars/maplibre/maplibre-gl-leaflet?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**2**](https://github.com/maplibre/maplibre-gl-leaflet/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | Zoom limits and layer visibility |
+| **[MapLibre Geocoder](https://github.com/maplibre/maplibre-gl-geocoder)** | <img src="https://img.shields.io/github/stars/maplibre/maplibre-gl-geocoder?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**5**](https://github.com/maplibre/maplibre-gl-geocoder/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | Accessibility, zoom cap, error handling |
+
+**Recently merged**
+
+- [maplibre-gl-js#9278](https://github.com/maplibre/maplibre-gl-js/pull/9278): keep the `aria-label` on a popup's close button after its content changes
+- [binaryen#9500](https://github.com/WebAssembly/binaryen/pull/9500): [NFC] Remove null checks before delete in MixedArena
+- [fourmolu#565](https://github.com/fourmolu/fourmolu/pull/565): Put the space after the arrow of a visible forall with leading arrows
+- [alltheplaces#21469](https://github.com/alltheplaces/alltheplaces/pull/21469): Add seattle_parks_and_recreation_toilets_us spider (128 locations)
+- [maputnik#2413](https://github.com/maplibre/maputnik/pull/2413): Keep the last loaded style URL in the Open dialog for reloading
+- [maplibre-gl-leaflet#103](https://github.com/maplibre/maplibre-gl-leaflet/pull/103): hide the layer outside its minZoom/maxZoom
+
+<sub>→ <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests">every merged PR on GitHub</a></sub>
+<!-- oss:end -->
+
+### `03 /` The stack.
+
+<p>
+  <img src="https://img.shields.io/badge/Python-111113?style=flat-square&logo=python&logoColor=c6f24e" alt="Python">
+  <img src="https://img.shields.io/badge/TypeScript-111113?style=flat-square&logo=typescript&logoColor=c6f24e" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Go-111113?style=flat-square&logo=go&logoColor=c6f24e" alt="Go">
+  <img src="https://img.shields.io/badge/React-111113?style=flat-square&logo=react&logoColor=c6f24e" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-111113?style=flat-square&logo=nextdotjs&logoColor=c6f24e" alt="Next.js">
+  <img src="https://img.shields.io/badge/FastAPI-111113?style=flat-square&logo=fastapi&logoColor=c6f24e" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Django-111113?style=flat-square&logo=django&logoColor=c6f24e" alt="Django">
+  <img src="https://img.shields.io/badge/Three.js-111113?style=flat-square&logo=threedotjs&logoColor=c6f24e" alt="Three.js">
+  <img src="https://img.shields.io/badge/libp2p-111113?style=flat-square&logo=libp2p&logoColor=c6f24e" alt="libp2p">
+  <img src="https://img.shields.io/badge/WebRTC-111113?style=flat-square&logo=webrtc&logoColor=c6f24e" alt="WebRTC">
+  <img src="https://img.shields.io/badge/LangChain-111113?style=flat-square&logo=langchain&logoColor=c6f24e" alt="LangChain">
+  <img src="https://img.shields.io/badge/PostgreSQL-111113?style=flat-square&logo=postgresql&logoColor=c6f24e" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Redis-111113?style=flat-square&logo=redis&logoColor=c6f24e" alt="Redis">
+  <img src="https://img.shields.io/badge/Docker-111113?style=flat-square&logo=docker&logoColor=c6f24e" alt="Docker">
+  <img src="https://img.shields.io/badge/AWS-111113?style=flat-square&logo=amazonwebservices&logoColor=c6f24e" alt="AWS">
+</p>
+
+**Certified:**
+[AWS Solutions Architect – Associate](https://www.credly.com/badges/f1422c8a-4525-477b-8607-9e0f2d146c04/public_url) ·
+[AWS Cloud Practitioner](https://www.credly.com/badges/ad2b34ca-43e8-485a-9461-4b61a0b0ef16/public_url) ·
+[Azure Fundamentals](https://www.credly.com/badges/19c1e2c8-9d77-4c69-96ec-f5998a43d3a2/public_url) ·
+[Azure AI Fundamentals](https://www.credly.com/badges/2fae1cc2-69c8-461c-a2d1-5fed365e524f/public_url) ·
+[Red Hat Enterprise App Dev](https://www.credly.com/badges/d56837a6-ea96-4ead-9305-143b35928a30/public_url)
+
+### `04 /` Let's ship it.
+
+Open to full-time roles (remote, hybrid or on-site) and freelance work in full stack and applied AI.
+Say hi at **[khadeer123ab@gmail.com](mailto:khadeer123ab@gmail.com)** or on **[LinkedIn](https://www.linkedin.com/in/khadeer-basha-shaik)**.

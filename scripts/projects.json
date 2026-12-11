@@ -1,0 +1,15 @@
+{
+  "thedotmack/claude-mem": { "name": "claude-mem", "note": "Worker daemon on Linux, OAuth expiry, sync port" },
+  "orhun/git-cliff": { "name": "git-cliff", "note": "<code>short_id</code> in templates, criterion benchmarks" },
+  "maplibre/maplibre-gl-js": { "name": "MapLibre GL JS", "note": "<code>line-offset</code> rendering, zoom limits, fullscreen, a11y" },
+  "WebAssembly/binaryen": { "name": "Binaryen", "note": "MixedArena cleanup" },
+  "python-visualization/folium": { "name": "folium", "note": "TopoJSON geometries, <code>JsCode</code> references, icons" },
+  "maplibre/maputnik": { "name": "Maputnik", "note": "Style editor features, color picker, PMTiles, i18n tests" },
+  "Nano-Collective/nanocoder": { "name": "nanocoder", "note": "<code>/retry</code> command fix" },
+  "leaflet-extras/leaflet-providers": { "name": "leaflet-providers", "note": "Tile service migrations, browser tests in CI" },
+  "alltheplaces/alltheplaces": { "name": "All the Places", "note": "New spiders and data-quality fixes for OpenStreetMap" },
+  "fourmolu/fourmolu": { "name": "fourmolu", "note": "Haskell formatter fixes" },
+  "maplibre/maplibre-style-spec": { "name": "MapLibre Style Spec", "note": "Spec documentation" },
+  "maplibre/maplibre-gl-leaflet": { "name": "maplibre-gl-leaflet", "note": "Zoom limits and layer visibility" },
+  "maplibre/maplibre-gl-geocoder": { "name": "MapLibre Geocoder", "note": "Accessibility, zoom cap, error handling" }
+}
