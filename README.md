@@ -22,9 +22,9 @@ I spend a lot of my time fixing bugs and shipping small, well-tested improvement
 
 <!-- oss:start -->
 <p>
-  <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests"><img src="https://img.shields.io/badge/merged_PRs-321-c6f24e?style=for-the-badge&labelColor=111113" alt="merged PRs"></a>
-  <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests"><img src="https://img.shields.io/badge/projects-18-c6f24e?style=for-the-badge&labelColor=111113" alt="projects"></a>
-  <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests"><img src="https://img.shields.io/badge/combined_stars-196k%2B-c6f24e?style=for-the-badge&labelColor=111113" alt="combined stars"></a>
+  <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests"><img src="https://img.shields.io/badge/merged_PRs-391-c6f24e?style=for-the-badge&labelColor=111113" alt="merged PRs"></a>
+  <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests"><img src="https://img.shields.io/badge/projects-19-c6f24e?style=for-the-badge&labelColor=111113" alt="projects"></a>
+  <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests"><img src="https://img.shields.io/badge/combined_stars-201k%2B-c6f24e?style=for-the-badge&labelColor=111113" alt="combined stars"></a>
 </p>
 
 | Project | Stars | Merged | What I worked on |
@@ -34,14 +34,15 @@ I spend a lot of my time fixing bugs and shipping small, well-tested improvement
 | **[git-cliff](https://github.com/orhun/git-cliff)** | <img src="https://img.shields.io/github/stars/orhun/git-cliff?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**3**](https://github.com/orhun/git-cliff/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | <code>short_id</code> in templates, criterion benchmarks |
 | **[MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js)** | <img src="https://img.shields.io/github/stars/maplibre/maplibre-gl-js?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**8**](https://github.com/maplibre/maplibre-gl-js/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | <code>line-offset</code> rendering, zoom limits, fullscreen, a11y |
 | **[Binaryen](https://github.com/WebAssembly/binaryen)** | <img src="https://img.shields.io/github/stars/WebAssembly/binaryen?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**1**](https://github.com/WebAssembly/binaryen/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | MixedArena cleanup |
-| **[All the Places](https://github.com/alltheplaces/alltheplaces)** | <img src="https://img.shields.io/github/stars/alltheplaces/alltheplaces?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**240**](https://github.com/alltheplaces/alltheplaces/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | New spiders and data-quality fixes for OpenStreetMap |
+| **[All the Places](https://github.com/alltheplaces/alltheplaces)** | <img src="https://img.shields.io/github/stars/alltheplaces/alltheplaces?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**298**](https://github.com/alltheplaces/alltheplaces/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | New spiders and data-quality fixes for OpenStreetMap |
 
-<details><summary>12 more projects</summary>
+<details><summary>13 more projects</summary>
 
 | Project | Stars | Merged | What I worked on |
 |---|---|---:|---|
-| **[folium](https://github.com/python-visualization/folium)** | <img src="https://img.shields.io/github/stars/python-visualization/folium?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**5**](https://github.com/python-visualization/folium/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | TopoJSON geometries, <code>JsCode</code> references, icons |
-| **[PyRIT](https://github.com/microsoft/PyRIT)** | <img src="https://img.shields.io/github/stars/microsoft/PyRIT?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**3**](https://github.com/microsoft/PyRIT/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) |  |
+| **[folium](https://github.com/python-visualization/folium)** | <img src="https://img.shields.io/github/stars/python-visualization/folium?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**15**](https://github.com/python-visualization/folium/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | TopoJSON geometries, <code>JsCode</code> references, icons |
+| **[PyRIT](https://github.com/microsoft/PyRIT)** | <img src="https://img.shields.io/github/stars/microsoft/PyRIT?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**4**](https://github.com/microsoft/PyRIT/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) |  |
+| **[simple.css](https://github.com/kevquirk/simple.css)** | <img src="https://img.shields.io/github/stars/kevquirk/simple.css?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**1**](https://github.com/kevquirk/simple.css/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) |  |
 | **[Maputnik](https://github.com/maplibre/maputnik)** | <img src="https://img.shields.io/github/stars/maplibre/maputnik?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**20**](https://github.com/maplibre/maputnik/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | Style editor features, color picker, PMTiles, i18n tests |
 | **[nanocoder](https://github.com/Nano-Collective/nanocoder)** | <img src="https://img.shields.io/github/stars/Nano-Collective/nanocoder?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**1**](https://github.com/Nano-Collective/nanocoder/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | <code>/retry</code> command fix |
 | **[leaflet-providers](https://github.com/leaflet-extras/leaflet-providers)** | <img src="https://img.shields.io/github/stars/leaflet-extras/leaflet-providers?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**6**](https://github.com/leaflet-extras/leaflet-providers/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | Tile service migrations, browser tests in CI |
@@ -57,10 +58,10 @@ I spend a lot of my time fixing bugs and shipping small, well-tested improvement
 
 **Recently merged**
 
-- [aegisora#223](https://github.com/aegisora-ai/aegisora/pull/223): add threat cookbook with tested runtime decisions
-- [alltheplaces#21985](https://github.com/alltheplaces/alltheplaces/pull/21985): [RSG Group] Distinguish new gyms from temporary closures
-- [fourmolu#567](https://github.com/fourmolu/fourmolu/pull/567): Don't put a blank line inside an empty multiline export list
-- [PyRIT#5041](https://github.com/microsoft/PyRIT/pull/5041): Add adaptive_attack jailbreak template
+- [folium#2366](https://github.com/python-visualization/folium/pull/2366): Serialize numpy values in template options
+- [alltheplaces#22123](https://github.com/alltheplaces/alltheplaces/pull/22123): [Just Salad US] Link each restaurant to its menu
+- [simple.css#263](https://github.com/kevquirk/simple.css/pull/263): Colour links that wrap code like the code
+- [PyRIT#5044](https://github.com/microsoft/PyRIT/pull/5044): Add variation_selector_smuggler and sneaky_bits Encoding techniques
 
 <sub>→ <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests">every merged PR on GitHub</a></sub>
 <!-- oss:end -->
