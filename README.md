@@ -22,7 +22,7 @@ I spend a lot of my time fixing bugs and shipping small, well-tested improvement
 
 <!-- oss:start -->
 <p>
-  <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests"><img src="https://img.shields.io/badge/merged_PRs-656-c6f24e?style=for-the-badge&labelColor=111113" alt="merged PRs"></a>
+  <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests"><img src="https://img.shields.io/badge/merged_PRs-832-c6f24e?style=for-the-badge&labelColor=111113" alt="merged PRs"></a>
   <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests"><img src="https://img.shields.io/badge/projects-22-c6f24e?style=for-the-badge&labelColor=111113" alt="projects"></a>
   <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests"><img src="https://img.shields.io/badge/combined_stars-210k%2B-c6f24e?style=for-the-badge&labelColor=111113" alt="combined stars"></a>
 </p>
@@ -32,15 +32,15 @@ I spend a lot of my time fixing bugs and shipping small, well-tested improvement
 | **[claude-mem](https://github.com/thedotmack/claude-mem)** | <img src="https://img.shields.io/github/stars/thedotmack/claude-mem?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**3**](https://github.com/thedotmack/claude-mem/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | Worker daemon on Linux, OAuth expiry, sync port |
 | **[minimal-mistakes](https://github.com/mmistakes/minimal-mistakes)** | <img src="https://img.shields.io/github/stars/mmistakes/minimal-mistakes?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**1**](https://github.com/mmistakes/minimal-mistakes/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) |  |
 | **[git-cliff](https://github.com/orhun/git-cliff)** | <img src="https://img.shields.io/github/stars/orhun/git-cliff?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**3**](https://github.com/orhun/git-cliff/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | <code>short_id</code> in templates, criterion benchmarks |
-| **[MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js)** | <img src="https://img.shields.io/github/stars/maplibre/maplibre-gl-js?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**8**](https://github.com/maplibre/maplibre-gl-js/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | <code>line-offset</code> rendering, zoom limits, fullscreen, a11y |
+| **[MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js)** | <img src="https://img.shields.io/github/stars/maplibre/maplibre-gl-js?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**9**](https://github.com/maplibre/maplibre-gl-js/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | <code>line-offset</code> rendering, zoom limits, fullscreen, a11y |
 | **[Binaryen](https://github.com/WebAssembly/binaryen)** | <img src="https://img.shields.io/github/stars/WebAssembly/binaryen?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**1**](https://github.com/WebAssembly/binaryen/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | MixedArena cleanup |
-| **[All the Places](https://github.com/alltheplaces/alltheplaces)** | <img src="https://img.shields.io/github/stars/alltheplaces/alltheplaces?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**541**](https://github.com/alltheplaces/alltheplaces/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | New spiders and data-quality fixes for OpenStreetMap |
+| **[All the Places](https://github.com/alltheplaces/alltheplaces)** | <img src="https://img.shields.io/github/stars/alltheplaces/alltheplaces?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**713**](https://github.com/alltheplaces/alltheplaces/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | New spiders and data-quality fixes for OpenStreetMap |
 
 <details><summary>16 more projects</summary>
 
 | Project | Stars | Merged | What I worked on |
 |---|---|---:|---|
-| **[folium](https://github.com/python-visualization/folium)** | <img src="https://img.shields.io/github/stars/python-visualization/folium?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**22**](https://github.com/python-visualization/folium/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | TopoJSON geometries, <code>JsCode</code> references, icons |
+| **[folium](https://github.com/python-visualization/folium)** | <img src="https://img.shields.io/github/stars/python-visualization/folium?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**25**](https://github.com/python-visualization/folium/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | TopoJSON geometries, <code>JsCode</code> references, icons |
 | **[PyRIT](https://github.com/microsoft/PyRIT)** | <img src="https://img.shields.io/github/stars/microsoft/PyRIT?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**4**](https://github.com/microsoft/PyRIT/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) |  |
 | **[typeshed](https://github.com/python/typeshed)** | <img src="https://img.shields.io/github/stars/python/typeshed?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**3**](https://github.com/python/typeshed/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) |  |
 | **[simple.css](https://github.com/kevquirk/simple.css)** | <img src="https://img.shields.io/github/stars/kevquirk/simple.css?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**1**](https://github.com/kevquirk/simple.css/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) |  |
@@ -61,10 +61,10 @@ I spend a lot of my time fixing bugs and shipping small, well-tested improvement
 
 **Recently merged**
 
+- [alltheplaces#22780](https://github.com/alltheplaces/alltheplaces/pull/22780): [Adairs] Separate store labels for Adairs and Adairs Kids
+- [folium#2431](https://github.com/python-visualization/folium/pull/2431): Add stroke_dash_array option to TimeSliderChoropleth
+- [maplibre-gl-js#9440](https://github.com/maplibre/maplibre-gl-js/pull/9440): add `Map.setLocale` to change the UI strings of an existing map
 - [fourmolu#573](https://github.com/fourmolu/fourmolu/pull/573): Keep one-line trailing Haddocks on the same line as their record field
-- [webmail#2226](https://github.com/bulwarkmail/webmail/pull/2226): choose which app opens at start
-- [alltheplaces#22569](https://github.com/alltheplaces/alltheplaces/pull/22569): [Fressnapf] Fix spider: handle a store without an address
-- [folium#2351](https://github.com/python-visualization/folium/pull/2351): Speed up HeatMap redraws for large datasets
 
 <sub>→ <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests">every merged PR on GitHub</a></sub>
 <!-- oss:end -->
