@@ -22,19 +22,19 @@ I spend a lot of my time fixing bugs and shipping small, well-tested improvement
 
 <!-- oss:start -->
 <p>
-  <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests"><img src="https://img.shields.io/badge/merged_PRs-879-c6f24e?style=for-the-badge&labelColor=111113" alt="merged PRs"></a>
+  <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests"><img src="https://img.shields.io/badge/merged_PRs-939-c6f24e?style=for-the-badge&labelColor=111113" alt="merged PRs"></a>
   <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests"><img src="https://img.shields.io/badge/projects-22-c6f24e?style=for-the-badge&labelColor=111113" alt="projects"></a>
   <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests"><img src="https://img.shields.io/badge/combined_stars-210k%2B-c6f24e?style=for-the-badge&labelColor=111113" alt="combined stars"></a>
 </p>
 
 | Project | Stars | Merged | What I worked on |
 |---|---|---:|---|
-| **[claude-mem](https://github.com/thedotmack/claude-mem)** | <img src="https://img.shields.io/github/stars/thedotmack/claude-mem?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**45**](https://github.com/thedotmack/claude-mem/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | Worker daemon on Linux, OAuth expiry, sync port |
+| **[claude-mem](https://github.com/thedotmack/claude-mem)** | <img src="https://img.shields.io/github/stars/thedotmack/claude-mem?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**70**](https://github.com/thedotmack/claude-mem/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | Worker daemon on Linux, OAuth expiry, sync port |
 | **[minimal-mistakes](https://github.com/mmistakes/minimal-mistakes)** | <img src="https://img.shields.io/github/stars/mmistakes/minimal-mistakes?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**1**](https://github.com/mmistakes/minimal-mistakes/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) |  |
 | **[git-cliff](https://github.com/orhun/git-cliff)** | <img src="https://img.shields.io/github/stars/orhun/git-cliff?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**3**](https://github.com/orhun/git-cliff/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | <code>short_id</code> in templates, criterion benchmarks |
 | **[MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js)** | <img src="https://img.shields.io/github/stars/maplibre/maplibre-gl-js?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**9**](https://github.com/maplibre/maplibre-gl-js/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | <code>line-offset</code> rendering, zoom limits, fullscreen, a11y |
 | **[Binaryen](https://github.com/WebAssembly/binaryen)** | <img src="https://img.shields.io/github/stars/WebAssembly/binaryen?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**1**](https://github.com/WebAssembly/binaryen/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | MixedArena cleanup |
-| **[All the Places](https://github.com/alltheplaces/alltheplaces)** | <img src="https://img.shields.io/github/stars/alltheplaces/alltheplaces?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**713**](https://github.com/alltheplaces/alltheplaces/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | New spiders and data-quality fixes for OpenStreetMap |
+| **[All the Places](https://github.com/alltheplaces/alltheplaces)** | <img src="https://img.shields.io/github/stars/alltheplaces/alltheplaces?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**748**](https://github.com/alltheplaces/alltheplaces/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | New spiders and data-quality fixes for OpenStreetMap |
 
 <details><summary>16 more projects</summary>
 
@@ -61,9 +61,9 @@ I spend a lot of my time fixing bugs and shipping small, well-tested improvement
 
 **Recently merged**
 
-- [claude-mem#7923](https://github.com/thedotmack/claude-mem/pull/7923): redact curl cookies after a quoted path or a continued line
+- [claude-mem#8013](https://github.com/thedotmack/claude-mem/pull/8013): count merges and publishes that start with a variable
+- [alltheplaces#22854](https://github.com/alltheplaces/alltheplaces/pull/22854): [Crown] Correct the country code for Northern Ireland stores
 - [opendia#135](https://github.com/aeonfun/opendia/pull/135): page_navigate wait_for waits for the new page
-- [alltheplaces#22780](https://github.com/alltheplaces/alltheplaces/pull/22780): [Adairs] Separate store labels for Adairs and Adairs Kids
 - [folium#2431](https://github.com/python-visualization/folium/pull/2431): Add stroke_dash_array option to TimeSliderChoropleth
 
 <sub>→ <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests">every merged PR on GitHub</a></sub>
