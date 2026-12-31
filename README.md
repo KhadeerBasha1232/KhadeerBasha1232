@@ -23,31 +23,30 @@ I spend a lot of my time fixing bugs and shipping small, well-tested improvement
 <!-- oss:start -->
 <p>
   <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests"><img src="https://img.shields.io/badge/merged_PRs-1000-c6f24e?style=for-the-badge&labelColor=111113" alt="merged PRs"></a>
-  <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests"><img src="https://img.shields.io/badge/projects-19-c6f24e?style=for-the-badge&labelColor=111113" alt="projects"></a>
-  <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests"><img src="https://img.shields.io/badge/combined_stars-205k%2B-c6f24e?style=for-the-badge&labelColor=111113" alt="combined stars"></a>
+  <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests"><img src="https://img.shields.io/badge/projects-18-c6f24e?style=for-the-badge&labelColor=111113" alt="projects"></a>
+  <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests"><img src="https://img.shields.io/badge/combined_stars-195k%2B-c6f24e?style=for-the-badge&labelColor=111113" alt="combined stars"></a>
 </p>
 
 | Project | Stars | Merged | What I worked on |
 |---|---|---:|---|
 | **[claude-mem](https://github.com/thedotmack/claude-mem)** | <img src="https://img.shields.io/github/stars/thedotmack/claude-mem?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**82**](https://github.com/thedotmack/claude-mem/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | Worker daemon on Linux, OAuth expiry, sync port |
 | **[minimal-mistakes](https://github.com/mmistakes/minimal-mistakes)** | <img src="https://img.shields.io/github/stars/mmistakes/minimal-mistakes?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**1**](https://github.com/mmistakes/minimal-mistakes/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) |  |
-| **[MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js)** | <img src="https://img.shields.io/github/stars/maplibre/maplibre-gl-js?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**3**](https://github.com/maplibre/maplibre-gl-js/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | <code>line-offset</code> rendering, zoom limits, fullscreen, a11y |
+| **[MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js)** | <img src="https://img.shields.io/github/stars/maplibre/maplibre-gl-js?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**2**](https://github.com/maplibre/maplibre-gl-js/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | <code>line-offset</code> rendering, zoom limits, fullscreen, a11y |
 | **[summernote](https://github.com/summernote/summernote)** | <img src="https://img.shields.io/github/stars/summernote/summernote?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**1**](https://github.com/summernote/summernote/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) |  |
 | **[Binaryen](https://github.com/WebAssembly/binaryen)** | <img src="https://img.shields.io/github/stars/WebAssembly/binaryen?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**1**](https://github.com/WebAssembly/binaryen/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | MixedArena cleanup |
-| **[All the Places](https://github.com/alltheplaces/alltheplaces)** | <img src="https://img.shields.io/github/stars/alltheplaces/alltheplaces?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**850**](https://github.com/alltheplaces/alltheplaces/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | New spiders and data-quality fixes for OpenStreetMap |
+| **[All the Places](https://github.com/alltheplaces/alltheplaces)** | <img src="https://img.shields.io/github/stars/alltheplaces/alltheplaces?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**862**](https://github.com/alltheplaces/alltheplaces/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | New spiders and data-quality fixes for OpenStreetMap |
 
-<details><summary>13 more projects</summary>
+<details><summary>12 more projects</summary>
 
 | Project | Stars | Merged | What I worked on |
 |---|---|---:|---|
 | **[folium](https://github.com/python-visualization/folium)** | <img src="https://img.shields.io/github/stars/python-visualization/folium?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**1**](https://github.com/python-visualization/folium/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | TopoJSON geometries, <code>JsCode</code> references, icons |
-| **[PyRIT](https://github.com/microsoft/PyRIT)** | <img src="https://img.shields.io/github/stars/microsoft/PyRIT?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**4**](https://github.com/microsoft/PyRIT/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) |  |
-| **[typeshed](https://github.com/python/typeshed)** | <img src="https://img.shields.io/github/stars/python/typeshed?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**3**](https://github.com/python/typeshed/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) |  |
 | **[simple.css](https://github.com/kevquirk/simple.css)** | <img src="https://img.shields.io/github/stars/kevquirk/simple.css?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**1**](https://github.com/kevquirk/simple.css/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) |  |
 | **[wayfire](https://github.com/WayfireWM/wayfire)** | <img src="https://img.shields.io/github/stars/WayfireWM/wayfire?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**1**](https://github.com/WayfireWM/wayfire/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) |  |
-| **[Maputnik](https://github.com/maplibre/maputnik)** | <img src="https://img.shields.io/github/stars/maplibre/maputnik?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**4**](https://github.com/maplibre/maputnik/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | Style editor features, color picker, PMTiles, i18n tests |
-| **[opendia](https://github.com/aeonfun/opendia)** | <img src="https://img.shields.io/github/stars/aeonfun/opendia?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**16**](https://github.com/aeonfun/opendia/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) |  |
-| **[webmail](https://github.com/bulwarkmail/webmail)** | <img src="https://img.shields.io/github/stars/bulwarkmail/webmail?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**16**](https://github.com/bulwarkmail/webmail/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) |  |
+| **[Maputnik](https://github.com/maplibre/maputnik)** | <img src="https://img.shields.io/github/stars/maplibre/maputnik?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**1**](https://github.com/maplibre/maputnik/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | Style editor features, color picker, PMTiles, i18n tests |
+| **[opendia](https://github.com/aeonfun/opendia)** | <img src="https://img.shields.io/github/stars/aeonfun/opendia?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**17**](https://github.com/aeonfun/opendia/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) |  |
+| **[webmail](https://github.com/bulwarkmail/webmail)** | <img src="https://img.shields.io/github/stars/bulwarkmail/webmail?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**13**](https://github.com/bulwarkmail/webmail/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) |  |
+| **[wavelog](https://github.com/wavelog/wavelog)** | <img src="https://img.shields.io/github/stars/wavelog/wavelog?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**1**](https://github.com/wavelog/wavelog/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) |  |
 | **[fourmolu](https://github.com/fourmolu/fourmolu)** | <img src="https://img.shields.io/github/stars/fourmolu/fourmolu?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**6**](https://github.com/fourmolu/fourmolu/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | Haskell formatter fixes |
 | **[MapLibre Style Spec](https://github.com/maplibre/maplibre-style-spec)** | <img src="https://img.shields.io/github/stars/maplibre/maplibre-style-spec?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**1**](https://github.com/maplibre/maplibre-style-spec/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | Spec documentation |
 | **[maplibre-gl-leaflet](https://github.com/maplibre/maplibre-gl-leaflet)** | <img src="https://img.shields.io/github/stars/maplibre/maplibre-gl-leaflet?style=flat-square&label=%E2%98%85&labelColor=111113&color=111113" alt="stars"> | [**1**](https://github.com/maplibre/maplibre-gl-leaflet/pulls?q=is%3Apr+author%3AKhadeerBasha1232+is%3Amerged) | Zoom limits and layer visibility |
@@ -58,10 +57,10 @@ I spend a lot of my time fixing bugs and shipping small, well-tested improvement
 
 **Recently merged**
 
-- [alltheplaces#23236](https://github.com/alltheplaces/alltheplaces/pull/23236): [Deloitte] Drop generic images
+- [alltheplaces#23200](https://github.com/alltheplaces/alltheplaces/pull/23200): [Holland Bakery ID] Remove the brand from branch names
+- [opendia#133](https://github.com/aeonfun/opendia/pull/133): page_analyze and element tools reach into iframes
+- [wavelog#4228](https://github.com/wavelog/wavelog/pull/4228): [Installer] Fix web root check on Windows
 - [webmail#2302](https://github.com/bulwarkmail/webmail/pull/2302): pick the account on the Filters page, and remove a script
-- [summernote#4831](https://github.com/summernote/summernote/pull/4831): Keep colour palette swatches visible in high contrast mode
-- [opendia#149](https://github.com/aeonfun/opendia/pull/149): detailed page_analyze lists every element that shares a name
 
 <sub>→ <a href="https://github.com/search?q=author%3AKhadeerBasha1232+is%3Apr+is%3Amerged+-user%3AKhadeerBasha1232&type=pullrequests">every merged PR on GitHub</a></sub>
 <!-- oss:end -->
